@@ -1,1 +1,1 @@
-SELECT * FROM {{source('destination_db', 'film')}}
+SELECT * FROM {{source('destination_db', 'films')}}
